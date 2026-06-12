@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card</title>
+    <style>
+        :root{
+            --red: rgb(93, 20, 20);
+            --blue: rgb(28, 28, 110);
+            --green: rgb(28, 87, 28);
+            --white: rgb(255, 255, 255);
+            --black: rgb(0, 0, 0);
+        }
+
+        #profileCard {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #ccc;
+            max-width: 420px;
+            border-radius: 10px;
+            background-color: #ffffff;
+            font-size: 20px;
+            margin-top:30px;
+                
+        }
+
+        #profileCard.active-status {
+            background-color: #e0ffe0;
+        }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--green) 0%, rgb(80, 20, 20) 45%, rgb(20, 20, 100) 100%);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        #buttonGroup {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            width: 100%;
+            max-width: 340px;
+        }
+
+        button {
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            margin: 0;
+            width: 100%;
+        }
+        
+        #profileImage {
+            max-height: 300px;
+            max-width: 310px;
+        }
+
+        
+               
+    </style>
+</head>
+<body>
+    <div id="profileCard">
+        <img src="https://placehold.co/100x100" id="profileImage" alt="Profile image">
+        <h2 id="profileName">John Doe</h2>
+        <p id="profileRole">Software Developer</p>
+        <p id="profileBio">Passionate about coding and learning new technologies</p>
+        <div id="buttonGroup">
+            <button id="updateNameBtn">Update Name</button>
+            <button id="updateRoleBtn">Update Role</button>
+            <button id="toggleStatusBtn">Toggle Active Status</button>
+            <button id="changeImageBtn">Change Image</button>
+        </div>
+    </div>
+    <script src="script[2].js"></script>
+</body>
+</html>
